@@ -128,5 +128,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📚 References
 
-- [PostForecasts.jl Documentation](https://github.com/LAMPSPUC/PostForecasts.jl)
+- [PostForecasts.jl Documentation]https://github.com/lipiecki/PostForecasts.jl
+
 - Relevant papers on electricity price forecasting and post-processing methods
